@@ -47,13 +47,5 @@ Run `php artisan test`. PHPUnit requires the PHP extensions listed by your local
 
 See [`docs/project-design.md`](docs/project-design.md) for the scope, requirements, module/role matrix, business rules, transaction flow, ERD, class diagram, and OOP mapping. The [`docs/user-manual.md`](docs/user-manual.md), [`docs/test-plan.md`](docs/test-plan.md), and [`docs/project-report-outline.md`](docs/project-report-outline.md) provide the user guide, test cases, and report/submission scaffold.
 
-## Important handoff notes
-
-- This is a student project codebase that the group must run, review, test, and understand.
-- Add real screenshots, a test plan/results, title page, problem statement, objectives, user manual, GitHub URL, and individual contribution evidence.
-- Confirm school-specific grading rules before defense.
-- Follow the instructor's AI-assistance disclosure policy.
-- `.env` and real credentials are intentionally excluded from this archive.
-
 
 Quarterly grading uses quarter and component fields on assessments. Review `config/grading.php` and confirm subject-category weights with your school before using real grades. A unit test for the quarterly calculation is in `tests/Unit/QuarterlyGradeCalculatorTest.php`.
