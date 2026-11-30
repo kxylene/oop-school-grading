@@ -1,0 +1,73 @@
+/* Keep Laravel's pagination controls compact when Tailwind is not loaded. */
+.pagination nav {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    flex-wrap: wrap;
+}
+
+/* Laravel renders a mobile and desktop version; show one compact version. */
+.pagination nav > div:first-child {
+    display: none;
+}
+
+.pagination nav > div:last-child {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    width: 100%;
+}
+
+.pagination nav p {
+    margin: 0;
+    color: var(--muted);
+    font-size: 11px;
+}
+
+.pagination nav svg {
+    display: block;
+    width: 14px;
+    height: 14px;
+}
+
+.pagination nav a,
+.pagination nav [aria-current="page"] span,
+.pagination nav [aria-disabled="true"] span {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-width: 28px;
+    height: 28px;
+    padding: 0 7px;
+    border: 1px solid var(--line);
+    border-radius: 6px;
+    background: #fff;
+    color: #55637a;
+    font-size: 11px;
+    text-decoration: none;
+}
+
+.pagination nav a:hover {
+    border-color: #cbd5ff;
+    background: var(--blue-light);
+    color: var(--blue);
+}
+
+.pagination nav [aria-current="page"] span {
+    border-color: var(--blue);
+    background: var(--blue);
+    color: #fff;
+}
+
+.pagination nav [aria-disabled="true"] span {
+    color: #a5adba;
+}
+
+@media (max-width: 600px) {
+    .pagination nav > div:last-child {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+}
