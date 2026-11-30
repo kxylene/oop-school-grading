@@ -43,9 +43,4 @@ The student report calculates weighted averages from recorded assessments. The d
 
 Run `php artisan test`. PHPUnit requires the PHP extensions listed by your local PHPUnit installation. Record real test results before final submission.
 
-## Project documentation
-
-See [`docs/project-design.md`](docs/project-design.md) for the scope, requirements, module/role matrix, business rules, transaction flow, ERD, class diagram, and OOP mapping. The [`docs/user-manual.md`](docs/user-manual.md), [`docs/test-plan.md`](docs/test-plan.md), and [`docs/project-report-outline.md`](docs/project-report-outline.md) provide the user guide, test cases, and report/submission scaffold.
-
-
 Quarterly grading uses quarter and component fields on assessments. Review `config/grading.php` and confirm subject-category weights with your school before using real grades. A unit test for the quarterly calculation is in `tests/Unit/QuarterlyGradeCalculatorTest.php`.
