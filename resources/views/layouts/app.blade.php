@@ -29,7 +29,13 @@
             <a href="{{ route('classes.index') }}" @class(['active' => request()->routeIs('classes.*')])>▦ <span>Class sections</span></a>
             <a href="{{ route('assessments.index') }}" @class(['active' => request()->routeIs('assessments.*')])>✓ <span>Assessments & grades</span></a>
             <div class="nav-label">PERFORMANCE & RECORDS</div>
-            <a href="{{ route('reports.students') }}" @class(['active' => request()->routeIs('reports.*')])>◷ <span>Reports</span></a>
+            <a href="{{ route('reports.students') }}" @class(['active' => request()->routeIs('reports.students')])>
+                ◷ <span>Student Reports</span>
+            </a>
+            
+            <a href="{{ route('reports.classes') }}" @class(['active' => request()->routeIs('reports.classes')])>
+                ▤ <span>Class Reports</span>
+            </a>
             @can('manage-school')
                 <a href="{{ route('audit.index') }}" @class(['active' => request()->routeIs('audit.*')])>☷ <span>Audit trail</span></a>
             @endcan
